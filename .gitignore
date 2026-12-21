@@ -1,0 +1,6 @@
+build/
+.cache/
+*.elf
+*.map
+*.bin
+.vscode/
